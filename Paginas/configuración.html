@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Configuración - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+  width:250px; height:100vh;
+  background:linear-gradient(135deg,#003366,#66CCFF);
+  position:fixed; top:0; left:0; padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; margin-bottom:20px; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li {
+  margin:15px 0; cursor:pointer; font-size:18px;
+}
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:25px;
+  border-radius:12px; box-shadow:0 3px 12px #0003;
+  margin-bottom:25px; width:95%;
+}
+
+label { display:block; font-weight:bold; color:#003366; margin-top:15px; }
+input, select {
+  width:100%; padding:12px; margin-top:6px;
+  border-radius:10px; border:1px solid #cdd8e4;
+}
+
+.btn {
+  margin-top:20px; padding:15px; width:100%;
+  background:#003366; color:white; border:none;
+  border-radius:10px; cursor:pointer;
+  font-size:17px;
+}
+.btn:hover { background:#005599; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>⚙ Configuración</li>
+    <li>🖥 Estado del Sistema</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Configuración del Sistema</h1>
+
+  <div class="card">
+    <h2 style="color:#003366;">Preferencias Generales</h2>
+
+    <label>Nombre de la Empresa</label>
+    <input type="text" value="Milkísimo S.A.">
+
+    <label>Correo Administrativo</label>
+    <input type="email" value="contacto@milkisimo.com">
+
+    <label>Zona Horaria</label>
+    <select>
+      <option>GMT -5 (Perú)</option>
+      <option>GMT -4</option>
+      <option>GMT -6</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#003366;">Notificaciones</h2>
+
+    <label>Alertas de Inventario</label>
+    <select>
+      <option>Activadas</option>
+      <option>Desactivadas</option>
+    </select>
+
+    <label>Alertas de Producción</label>
+    <select>
+      <option>Activadas</option>
+      <option>Desactivadas</option>
+    </select>
+
+    <label>Alertas de Ventas</label>
+    <select>
+      <option>Activadas</option>
+      <option>Desactivadas</option>
+    </select>
+
+    <button class="btn">Guardar Cambios</button>
+  </div>
+
+</div>
+
+</body>
+</html>

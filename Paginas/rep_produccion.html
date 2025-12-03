@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reportes de Producción - Milkísimo</title>
+<link rel="stylesheet" href="vendors/typicons.font/font/typicons.css">
+  <link rel="stylesheet" href="vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="css/vertical-layout-light/style.css">
+  <link rel="shortcut icon" href="images/Icon.png" />
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh; position:fixed; top:0; left:0;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar li { margin:15px 0; font-size:18px; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 3px 10px #0003; margin-bottom:25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <div class="container-fluid page-body-wrapper">
+        <nav class="sidebar sidebar-offcanvas" id="sidebar">
+            <ul class="nav" >
+                <li class="nav-item">
+                    <a class="nav-link" href="/J.Producción.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">Inicio</span>
+                    </a>
+                </li>
+                <li>
+                    class="nav-item">
+                    <a class="nav-link" href="Paginas/registrar_lote.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">🏭 Registrar Lote</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="/Paginas/prod_insumos.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">🥛 Insumos Necesarios</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="Paginas/maquinaria.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">⚙️ Maquinaria</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="Paginas/rep_produccion.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">📊 Reportes de Producción</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<div class="content">
+    <h1>Reportes de Producción</h1>
+
+    <div class="card">
+        <h2>Producción del Día</h2>
+        <p>✔ Yogurt Fresa: 120 L</p>
+        <p>✔ Leche Entera: 200 L</p>
+        <p>✔ Queso Fresco: 80 kg</p>
+    </div>
+
+    <div class="card">
+        <h2>Producción de la Semana</h2>
+        <p>Total generado: <b>2,450 unidades</b></p>
+    </div>
+
+    <div class="card">
+        <h2>Insumos Consumidos</h2>
+        <p>Leche cruda: 950 L</p>
+        <p>Azúcar: 135 kg</p>
+        <p>Cultivos: 40 kg</p>
+    </div>
+    <div class="content">
+  <h1>Reporte de Producción</h1>
+
+  <div class="card">
+    <h2 style="color:#003366;">Producción por Producto</h2>
+
+    <div class="chart"></div>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#003366;">Historial de Lotes</h2>
+
+    <table>
+      <tr>
+        <th>Lote</th>
+        <th>Producto</th>
+        <th>Cantidad</th>
+        <th>Estado</th>
+      </tr>
+
+      <tr>
+        <td>#YF120</td>
+        <td>Yogurt Fresa</td>
+        <td>250 L</td>
+        <td class="status-ok">Completado</td>
+      </tr>
+
+      <tr>
+        <td>#LC240</td>
+        <td>Leche Cultivada</td>
+        <td>180 L</td>
+        <td class="status-warn">Observación</td>
+      </tr>
+
+      <tr>
+        <td>#LP099</td>
+        <td>Leche Pasteurizada</td>
+        <td>90 L</td>
+        <td class="status-bad">Falló</td>
+      </tr>
+
+    </table>
+  </div>
+
+</div>
+
+</div>
+
+<!-- JS -->
+  <script src="vendors/js/vendor.bundle.base.js"></script>
+  <script src="js/off-canvas.js"></script>
+  <script src="js/hoverable-collapse.js"></script>
+  <script src="js/template.js"></script>
+
+  <!-- CHARTS -->
+  <script src="vendors/chart.js/Chart.min.js"></script>
+
+</body>
+</html>

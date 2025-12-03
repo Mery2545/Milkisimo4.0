@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Lote - Milkísimo</title>
+  <link rel="stylesheet" href="vendors/typicons.font/font/typicons.css">
+  <link rel="stylesheet" href="vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="css/vertical-layout-light/style.css">
+  <link rel="shortcut icon" href="images/Icon.png" />
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh; position:fixed; top:0; left:0;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    color:white; padding:20px;
+}
+.sidebar h2 { text-align:center; margin-bottom:30px; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { margin:15px 0; font-size:18px; cursor:pointer; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:25px; border-radius:12px;
+    box-shadow:0 3px 10px #0003; max-width:700px;
+}
+
+label { display:block; margin-top:15px; font-weight:bold; }
+input, select {
+    width:100%; padding:12px; margin-top:5px;
+    border-radius:10px; border:1px solid #ccd9e0;
+}
+
+.btn {
+    margin-top:20px; width:100%; padding:15px;
+    background:#003366; color:white;
+    border:none; border-radius:10px; font-size:18px;
+    cursor:pointer;
+}
+.btn:hover { background:#005599; }
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <div class="container-fluid page-body-wrapper">
+        <nav class="sidebar sidebar-offcanvas" id="sidebar">
+            <ul class="nav" >
+                <li class="nav-item">
+                    <a class="nav-link" href="/J.Producción.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">Inicio</span>
+                    </a>
+                </li>
+                <li>
+                    class="nav-item">
+                    <a class="nav-link" href="Paginas/registrar_lote.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">🏭 Registrar Lote</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="/Paginas/prod_insumos.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">🥛 Insumos Necesarios</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="Paginas/maquinaria.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">⚙️ Maquinaria</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="Paginas/rep_produccion.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">📊 Reportes de Producción</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<div class="content">
+    <h1>Registrar Nuevo Lote</h1>
+
+    <div class="card">
+        <label>Producto</label>
+        <select>
+            <option>Yogurt Fresa 1L</option>
+            <option>Leche Entera 1L</option>
+            <option>Queso Fresco 500g</option>
+        </select>
+
+        <label>Cantidad Producida</label>
+        <input type="number" placeholder="Ej: 200">
+
+        <label>Fecha de Producción</label>
+        <input type="date">
+
+        <label>Responsable</label>
+        <input type="text" placeholder="Nombre del operador">
+
+        <button class="btn">💙 Registrar Lote</button>
+    </div>
+</div>
+
+ <!-- JS -->
+  <script src="vendors/js/vendor.bundle.base.js"></script>
+  <script src="js/off-canvas.js"></script>
+  <script src="js/hoverable-collapse.js"></script>
+  <script src="js/template.js"></script>
+
+  <!-- CHARTS -->
+  <script src="vendors/chart.js/Chart.min.js"></script>
+
+</body>
+</html>

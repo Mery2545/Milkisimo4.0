@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos por Agotarse - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh; background:linear-gradient(135deg,#003366,#66CCFF);
+    padding:20px; position:fixed; color:white;
+}
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 3px 10px #0003;
+}
+
+table { width:100%; border-collapse:collapse; }
+th { background:#003366; color:white; padding:12px; }
+td { padding:12px; border-bottom:1px solid #dce3eb; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>📦 Inventario General</li>
+        <li>📥 Entradas y Salidas</li>
+        <li>⏳ Próximos a vencer</li>
+        <li>⚠ Productos por agotarse</li>
+        <li>📊 Stock actual</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Productos por Agotarse</h1>
+
+    <div class="card">
+        <table>
+            <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Estado</th>
+            </tr>
+
+            <tr>
+                <td>Queso Fresco</td>
+                <td>40 kg</td>
+                <td style="color:orange;">Bajo stock</td>
+            </tr>
+
+            <tr>
+                <td>Yogurt Frutado</td>
+                <td>15 unidades</td>
+                <td style="color:red;">Crítico</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>

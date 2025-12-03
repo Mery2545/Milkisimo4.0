@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Milkisimo - Jefe de Producción</title>
+
+  <link rel="stylesheet" href="vendors/typicons.font/font/typicons.css">
+  <link rel="stylesheet" href="vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="css/vertical-layout-light/style.css">
+  <link rel="shortcut icon" href="images/Icon.png" />
+</head>
+
+<body>
+  <div class="container-scroller">
+
+    <!-- NAVBAR -->
+    <nav class="navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
+      <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+        <a class="navbar-brand brand-logo" href="J.Producción.html"><img src="images/Logo.png" alt="logo" /></a>
+        <a class="navbar-brand brand-logo-mini" href="J.Producción.html"><img src="images/logo-mini.png" alt="logo" /></a>
+      </div>
+
+      <div class="navbar-menu-wrapper d-flex align-items-center justify-content-end">
+
+        <ul class="navbar-nav mr-lg-2">
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link">Producción</a></li>
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link">Reportes</a></li>
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link">Insumos</a></li>
+        </ul>
+
+        <ul class="navbar-nav navbar-nav-right">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" id="profileDropdown" data-toggle="dropdown">
+              <i class="typcn typcn-user-outline"></i>
+              <span class="nav-profile-name">Jefe de Producción</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right navbar-dropdown">
+              <a class="dropdown-item"><i class="typcn typcn-cog"></i> Configuración</a>
+              <a class="dropdown-item" href="login.html"><i class="typcn typcn-power"></i> Cerrar sesión</a>
+            </div>
+          </li>
+
+          <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center"
+            type="button" data-toggle="offcanvas">
+            <span class="typcn typcn-th-menu"></span>
+          </button>
+        </ul>
+
+      </div>
+    </nav>
+    <div class="container-fluid page-body-wrapper">
+
+      <!-- SIDEBAR -->
+      <nav class="sidebar sidebar-offcanvas" id="sidebar">
+        <ul class="nav">
+
+          <li class="nav-item">
+            <div class="d-flex sidebar-profile">
+              <div class="sidebar-profile-image">
+                <img src="images/faces/face21.jpg" alt="image">
+              </div>
+              <div class="sidebar-profile-name">
+                <p class="sidebar-name">Jefe de Producción</p>
+                <p class="sidebar-designation">Área de fábrica</p>
+              </div>
+            </div>
+            <p class="sidebar-menu-title">Panel de Producción</p>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="J.Producción.html">
+              <i class="typcn typcn-device-desktop menu-icon"></i>
+              <span class="menu-title">Inicio</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/registrar_lote.html">
+              <i class="typcn typcn-edit menu-icon"></i>
+              <span class="menu-title">Registrar Lote</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/prod_insumos.html">
+              <i class="typcn typcn-shopping-bag menu-icon"></i>
+              <span class="menu-title">Insumos Necesarios</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/maquinaria.html">
+              <i class="typcn typcn-cog-outline menu-icon"></i>
+              <span class="menu-title">Maquinaria</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/rep_produccion.html">
+              <i class="typcn typcn-chart-bar menu-icon"></i>
+              <span class="menu-title">Reportes de Producción</span>
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+      <!-- MAIN PANEL -->
+      <div class="main-panel">
+        <div class="content-wrapper">
+
+          <h3 class="mb-4 font-weight-bold">Panel de Producción</h3>
+
+          <div class="row">
+
+            <div class="col-xl-6 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Lotes en Proceso</h4>
+                  <canvas id="chartProceso"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-6 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Lotes Terminados</h4>
+                  <canvas id="chartTerminados"></canvas>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <footer class="footer">
+          <div class="d-sm-flex justify-content-center justify-content-sm-between">
+            <span class="text-center">© Milkísimo 2025</span>
+          </div>
+        </footer>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="vendors/js/vendor.bundle.base.js"></script>
+  <script src="js/off-canvas.js"></script>
+  <script src="js/hoverable-collapse.js"></script>
+  <script src="js/template.js"></script>
+
+  <!-- CHART -->
+  <script src="vendors/chart.js/Chart.min.js"></script>
+
+  <script>
+    new Chart(document.getElementById("chartProceso"), {
+      type: 'bar',
+      data: {
+        labels: ["Lote 1", "Lote 2", "Lote 3"],
+        datasets: [{
+          label: "En proceso",
+          data: [15, 30, 25],
+          backgroundColor: "rgba(0,120,255,0.7)"
+        }]
+      }
+    });
+
+    new Chart(document.getElementById("chartTerminados"), {
+      type: 'bar',
+      data: {
+        labels: ["Lote A", "Lote B", "Lote C"],
+        datasets: [{
+          label: "Terminados",
+          data: [40, 60, 30],
+          backgroundColor: "rgba(0,180,120,0.7)"
+        }]
+      }
+    });
+  </script>
+
+</body>
+</html>

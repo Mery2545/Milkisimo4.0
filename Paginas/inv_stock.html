@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Stock Actual - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    padding:20px; color:white; position:fixed;
+}
+
+.content { margin-left:270px; padding:30px; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 3px 10px #0003; margin-bottom:20px;
+}
+
+.grid {
+    display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
+}
+
+.item {
+    background:#f0f7ff; padding:20px; border-radius:12px;
+    border:1px solid #cbd7e6; text-align:center;
+}
+.item h3 { margin-bottom:10px; color:#003366; }
+.item p { font-size:24px; font-weight:bold; color:#0066cc; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>📦 Inventario General</li>
+        <li>📥 Entradas y Salidas</li>
+        <li>⏳ Próximos a vencer</li>
+        <li>⚠ Productos por agotarse</li>
+        <li>📊 Stock actual</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1 style="color:#003366;">Stock Actual</h1>
+
+    <div class="card">
+        <div class="grid">
+            <div class="item">
+                <h3>Leche Entera</h3>
+                <p>350 L</p>
+            </div>
+
+            <div class="item">
+                <h3>Yogurt Fresa</h3>
+                <p>120 U</p>
+            </div>
+
+            <div class="item">
+                <h3>Queso Fresco</h3>
+                <p>40 Kg</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

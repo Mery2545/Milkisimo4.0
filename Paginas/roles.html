@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Roles - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh; position:fixed; left:0; top:0;
+    padding:20px;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    color:white;
+}
+.sidebar li { margin:15px 0; font-size:18px; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 5px 15px #0002; max-width:600px;
+}
+.role-box {
+    padding:15px; background:#f0f7ff; border:1px solid #c7d9e8;
+    border-radius:12px; margin-bottom:10px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>➕ Crear Usuario</li>
+        <li>📝 Registrar Usuarios</li>
+        <li>🧩 Roles</li>
+        <li>🔐 Contraseñas</li>
+        <li>📋 Lista de Usuarios</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Roles del Sistema</h1>
+
+    <div class="card">
+        <div class="role-box">👑 Administrador — Acceso total</div>
+        <div class="role-box">🏭 Jefe de Producción — Producción + Insumos</div>
+        <div class="role-box">📦 Jefe de Almacén — Inventario + Alertas</div>
+        <div class="role-box">🛒 Vendedor — Ventas + Inventario consulta</div>
+    </div>
+</div>
+
+</body>
+</html>
+

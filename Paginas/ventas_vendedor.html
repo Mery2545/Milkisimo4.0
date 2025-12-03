@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Historial de Ventas - Milkísimo</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdn.datatables.net/2.0.0/css/dataTables.dataTables.min.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+    body { margin:0; font-family:Arial; background:#eef6ff; }
+
+    .sidebar {
+        width:250px; height:100vh; position:fixed; top:0; left:0;
+        background: linear-gradient(135deg, #003366, #66CCFF);
+        padding:20px; color:white;
+    }
+    .sidebar h2 { text-align:center; }
+    .sidebar li { margin:15px 0; font-size:18px; }
+
+    .content { margin-left:270px; padding:30px; }
+
+    h1 { color:#003366; }
+
+    table {
+        width:100%;
+        border-collapse: collapse;
+        background:white;
+        box-shadow:0 3px 10px #0003;
+        border-radius:10px;
+        overflow:hidden;
+    }
+    th, td { padding:15px; border-bottom:1px solid #eee; }
+    th { background:#003366; color:white; }
+    tr:hover { background:#f0f8ff; }
+
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>🏠 Dashboard</li>
+        <li>🧾 Registrar Venta</li>
+        <li>📦 Inventario Disponible</li>
+        <li>📊 Historial de Ventas</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Historial de Ventas</h1>
+
+    <table>
+        <tr>
+            <th>Fecha</th>
+            <th>Producto</th>
+            <th>Cantidad</th>
+            <th>Total (S/)</th>
+        </tr>
+
+        <tr>
+            <td>2025-11-26</td>
+            <td>Yogurt Fresa</td>
+            <td>3</td>
+            <td>16.50</td>
+        </tr>
+
+        <tr>
+            <td>2025-11-26</td>
+            <td>Leche Entera</td>
+            <td>5</td>
+            <td>25.00</td>
+        </tr>
+
+        <tr>
+            <td>2025-11-25</td>
+            <td>Queso Fresco</td>
+            <td>2</td>
+            <td>22.00</td>
+        </tr>
+
+    </table>
+</div>
+
+<script src="https://cdn.datatables.net/2.0.0/js/dataTables.min.js"></script>
+<script src="js/app.js"></script>
+<script>
+// Valores de ejemplo (reemplazar con datos reales)
+document.getElementById('ventasHoy').textContent = 'S/ 1,240.00';
+document.getElementById('prodActiva').textContent = '3 lotes';
+document.getElementById('stockCritico').textContent = '4 productos';
+document.getElementById('usersAct').textContent = '7 activos';
+
+
+// Chart.js — ventas semana
+const ctx = document.getElementById('chartVentasSemana');
+if(ctx) new Chart(ctx, { type:'line', data:{ labels:['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'], datasets:[{label:'Ventas (S/)', data:[120,200,150,220,180,260,300], fill:true, tension:0.3}]}, options:{responsive:true} });
+
+
+if(document.querySelector('#movimientos')) new DataTable('#movimientos');
+</script>
+
+</body>
+</html>

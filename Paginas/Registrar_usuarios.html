@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Usuarios - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+.sidebar {
+    width:250px; height:100vh; position:fixed; top:0; left:0;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar li { margin:15px 0; font-size:18px; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 3px 10px #0003; margin-bottom:20px;
+    max-width:900px;
+}
+table {
+    width:100%; border-collapse:collapse;
+}
+th, td {
+    padding:12px; border-bottom:1px solid #cdd8e1;
+}
+th { background:#003366; color:white; }
+
+.btn {
+    margin-top:20px; width:100%; padding:15px;
+    background:#003366; color:white; border:none;
+    border-radius:10px; font-size:18px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>➕ Crear Usuario</li>
+        <li>📝 Registrar Usuarios</li>
+        <li>🧩 Roles</li>
+        <li>🔐 Contraseñas</li>
+        <li>📋 Lista de Usuarios</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Registrar Usuarios</h1>
+
+    <div class="card">
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Rol</th>
+                <th>Acción</th>
+            </tr>
+
+            <tr>
+                <td><input type="text" placeholder="Ej: Carlos Vega"></td>
+                <td><input type="email" placeholder="usuario@milkisimo.com"></td>
+                <td>
+                    <select>
+                        <option>Administrador</option>
+                        <option>Producción</option>
+                        <option>Almacén</option>
+                        <option>Ventas</option>
+                    </select>
+                </td>
+                <td><button class="btn">Guardar</button></td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
+

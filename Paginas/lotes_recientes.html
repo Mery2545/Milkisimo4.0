@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Lotes en Proceso - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+  width:250px; height:100vh; background:linear-gradient(135deg,#003366,#66CCFF);
+  padding:20px; position:fixed; color:white;
+}
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:20px; border-radius:12px;
+  box-shadow:0 3px 10px #0003;
+}
+
+table { width:100%; border-collapse:collapse; }
+th { background:#003366; color:white; padding:12px; }
+td { padding:12px; border-bottom:1px solid #c8d4e0; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>⚙ Producción Activa</li>
+    <li>🔄 Lotes en Proceso</li>
+    <li>📦 Insumos Usados</li>
+    <li>🧪 Control de Calidad</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Lotes en Proceso</h1>
+
+  <div class="card">
+
+    <table>
+      <tr>
+        <th>Lote</th>
+        <th>Producto</th>
+        <th>Inicio</th>
+        <th>Tiempo Estimado</th>
+        <th>Progreso</th>
+      </tr>
+
+      <tr>
+        <td>#YF120</td>
+        <td>Yogurt de Fresa</td>
+        <td>27/11/2025 - 09:00 AM</td>
+        <td>6 horas</td>
+        <td>65%</td>
+      </tr>
+
+      <tr>
+        <td>#LC240</td>
+        <td>Leche Cultivada</td>
+        <td>27/11/2025 - 10:20 AM</td>
+        <td>4.5 horas</td>
+        <td>48%</td>
+      </tr>
+
+    </table>
+
+  </div>
+</div>
+
+</body>
+</html>

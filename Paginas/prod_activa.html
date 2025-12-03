@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Producción Activa - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+  width:250px; height:100vh; position:fixed; top:0; left:0;
+  background:linear-gradient(135deg,#003366,#66CCFF); padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { margin:15px 0; font-size:18px; cursor:pointer; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:20px; border-radius:12px;
+  box-shadow:0 3px 10px #0003; margin-bottom:20px;
+}
+
+.status {
+  padding:10px; border-radius:10px; font-weight:bold;
+}
+.ok { background:#d9f7d9; color:#006600; }
+.proc { background:#fff4cc; color:#665500; }
+.stop { background:#ffe4e4; color:#990000; }
+
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+th { background:#003366; color:white; padding:12px; }
+td { padding:12px; border-bottom:1px solid #d7e1eb; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>⚙ Producción Activa</li>
+    <li>🔄 Lotes en Proceso</li>
+    <li>📦 Insumos Usados</li>
+    <li>🧪 Control de Calidad</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Producción Activa</h1>
+
+  <div class="card">
+    <table>
+      <tr>
+        <th>Producto</th>
+        <th>Lote</th>
+        <th>Estado</th>
+        <th>Progreso</th>
+      </tr>
+
+      <tr>
+        <td>Yogurt de Fresa</td>
+        <td>#YF120</td>
+        <td><span class="status proc">En proceso</span></td>
+        <td>65%</td>
+      </tr>
+
+      <tr>
+        <td>Queso Fresco</td>
+        <td>#QF332</td>
+        <td><span class="status ok">Completado</span></td>
+        <td>100%</td>
+      </tr>
+
+      <tr>
+        <td>Leche Pasteurizada</td>
+        <td>#LP099</td>
+        <td><span class="status stop">Detenido</span></td>
+        <td>28%</td>
+      </tr>
+
+    </table>
+  </div>
+</div>
+
+</body>
+</html>

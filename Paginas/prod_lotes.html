@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Crear Lote - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+  width:250px; height:100vh; background:linear-gradient(135deg,#003366,#66CCFF);
+  position:fixed; top:0; left:0; padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { margin:15px 0; cursor:pointer; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:25px; border-radius:12px;
+  box-shadow:0 3px 12px #0003;
+  width:95%;
+}
+
+label { font-weight:bold; color:#003366; margin-top:15px; display:block; }
+input, select {
+  width:100%; padding:12px; border:1px solid #cdd8e4;
+  border-radius:10px; margin-top:6px;
+}
+button {
+  margin-top:25px; padding:15px;
+  width:100%; border:none; border-radius:10px;
+  background:#003366; color:white; font-size:17px; cursor:pointer;
+}
+button:hover { background:#005599; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>⚙ Producción Activa</li>
+    <li>🔄 Lotes en Proceso</li>
+    <li>🧪 Crear Lote</li>
+    <li>📋 Lotes Recientes</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Crear Nuevo Lote</h1>
+
+  <div class="card">
+    <label>Producto</label>
+    <select>
+      <option>Yogurt de Fresa</option>
+      <option>Queso Fresco</option>
+      <option>Leche Pasteurizada</option>
+      <option>Mantequilla</option>
+      <option>Leche Cultivada</option>
+    </select>
+
+    <label>Cantidad a producir (L / Kg / Unidades)</label>
+    <input type="number" placeholder="Ejemplo: 250 L">
+
+    <label>Fecha de inicio</label>
+    <input type="date">
+
+    <label>Responsable</label>
+    <input type="text" placeholder="Nombre del operador">
+
+    <label>Notas del lote</label>
+    <input type="text" placeholder="Observación opcional">
+
+    <button>Registrar Lote</button>
+  </div>
+</div>
+
+</body>
+</html>
+

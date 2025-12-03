@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Control de Calidad - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+  width:250px; height:100vh; background:linear-gradient(135deg,#003366,#66CCFF);
+  padding:20px; position:fixed; color:white;
+}
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:20px; border-radius:12px;
+  box-shadow:0 3px 10px #0003; margin-bottom:20px;
+}
+
+label { display:block; margin-top:15px; color:#003366; font-weight:bold; }
+input, select {
+  width:100%; padding:12px; margin-top:5px;
+  border:1px solid #cdd8e4; border-radius:10px;
+}
+
+.table-card {
+  margin-top:20px;
+}
+
+.btn {
+  margin-top:20px; width:100%; padding:14px;
+  background:#003366; color:white; border:none;
+  border-radius:10px; cursor:pointer; font-size:18px;
+}
+.btn:hover { background:#005599; }
+
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+th { background:#003366; color:white; padding:12px; }
+td { padding:12px; border-bottom:1px solid #d4dde7; }
+
+.status-ok { color:green; font-weight:bold; }
+.status-bad { color:red; font-weight:bold; }
+.status-warn { color:orange; font-weight:bold; }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>⚙ Producción Activa</li>
+    <li>🔄 Lotes en Proceso</li>
+    <li>📦 Insumos Usados</li>
+    <li>🧪 Control de Calidad</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Control de Calidad</h1>
+
+  <div class="card">
+    <h2 style="color:#003366;">Registrar Inspección</h2>
+
+    <label>Lote</label>
+    <select>
+      <option>#YF120 – Yogurt Fresa</option>
+      <option>#LC240 – Leche Cultivada</option>
+      <option>#QF332 – Queso Fresco</option>
+    </select>
+
+    <label>Resultado</label>
+    <select>
+      <option>Aprobado</option>
+      <option>Con Observaciones</option>
+      <option>Rechazado</option>
+    </select>
+
+    <label>Observaciones</label>
+    <input type="text" placeholder="Notas del inspector">
+
+    <button class="btn">Guardar Resultado</button>
+  </div>
+
+  <div class="card table-card">
+    <h2 style="color:#003366;">Historial de Calidad</h2>
+
+    <table>
+      <tr>
+        <th>Lote</th>
+        <th>Producto</th>
+        <th>Resultado</th>
+        <th>Inspector</th>
+      </tr>
+
+      <tr>
+        <td>#YF120</td>
+        <td>Yogurt Fresa</td>
+        <td class="status-ok">Aprobado</td>
+        <td>María López</td>
+      </tr>
+
+      <tr>
+        <td>#LC240</td>
+        <td>Leche Cultivada</td>
+        <td class="status-warn">Observación</td>
+        <td>José Ríos</td>
+      </tr>
+
+      <tr>
+        <td>#QF332</td>
+        <td>Queso Fresco</td>
+        <td class="status-bad">Rechazado</td>
+        <td>Sara Campos</td>
+      </tr>
+
+    </table>
+  </div>
+
+</div>
+
+</body>
+</html>
+

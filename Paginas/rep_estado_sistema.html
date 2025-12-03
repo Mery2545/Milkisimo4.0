@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Estado del Sistema - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+  width:250px; height:100vh;
+  background:linear-gradient(135deg,#003366,#66CCFF);
+  position:fixed; top:0; left:0;
+  padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; margin-bottom:20px; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { margin:15px 0; cursor:pointer; font-size:18px; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:25px;
+  border-radius:12px; box-shadow:0 3px 12px #0003;
+  margin-bottom:25px; width:95%;
+}
+
+.status-ok { color:green; font-weight:bold; }
+.status-warn { color:orange; font-weight:bold; }
+.status-critical { color:red; font-weight:bold; }
+
+.table {
+  width:100%; border-collapse:collapse; margin-top:10px;
+}
+.table th {
+  background:#003366; color:white; padding:12px;
+}
+.table td {
+  padding:12px; border-bottom:1px solid #d7e0eb;
+}
+
+.chart {
+  height:180px; background:linear-gradient(90deg,#66CCFF,#003366);
+  border-radius:12px; margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>⚙ Configuración</li>
+    <li>🖥 Estado del Sistema</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Estado del Sistema</h1>
+
+  <div class="card">
+    <h2 style="color:#003366;">Servicios Principales</h2>
+
+    <table class="table">
+      <tr>
+        <th>Servicio</th>
+        <th>Estado</th>
+        <th>Última Revisión</th>
+      </tr>
+
+      <tr>
+        <td>Servidor de Producción</td>
+        <td class="status-ok">Operativo</td>
+        <td>27/11/2025 - 10:15 AM</td>
+      </tr>
+
+      <tr>
+        <td>Base de Datos</td>
+        <td class="status-ok">Estable</td>
+        <td>27/11/2025 - 10:10 AM</td>
+      </tr>
+
+      <tr>
+        <td>Servidor de Inventario</td>
+        <td class="status-warn">Demora</td>
+        <td>27/11/2025 - 09:55 AM</td>
+      </tr>
+
+      <tr>
+        <td>Servidor de Reportes</td>
+        <td class="status-critical">Caído</td>
+        <td>27/11/2025 - 07:22 AM</td>
+      </tr>
+
+    </table>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#003366;">Rendimiento del Sistema</h2>
+
+    <div class="chart"></div>
+  </div>
+
+</div>
+
+</body>
+</html>

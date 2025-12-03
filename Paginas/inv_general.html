@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inventario General - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh; position:fixed; top:0; left:0;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar li { margin:15px 0; font-size:18px; cursor:pointer; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 3px 10px #0003;
+}
+
+table { width:100%; border-collapse:collapse; margin-top:20px; }
+th {
+    background:#003366; color:white; padding:12px;
+}
+td {
+    padding:12px; border-bottom:1px solid #ccd9e0;
+}
+</style>
+</head>
+
+<body>
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>📦 Inventario General</li>
+        <li>📥 Entradas y Salidas</li>
+        <li>⏳ Próximos a vencer</li>
+        <li>⚠ Productos por agotarse</li>
+        <li>📊 Stock actual</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Inventario General</h1>
+
+    <div class="card">
+        <table>
+            <tr>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Cantidad</th>
+                <th>Unidad</th>
+                <th>Estado</th>
+            </tr>
+
+            <tr>
+                <td>Leche Entera</td>
+                <td>Lácteos</td>
+                <td>350</td>
+                <td>Litros</td>
+                <td>OK</td>
+            </tr>
+
+            <tr>
+                <td>Yogurt Fresa</td>
+                <td>Postres</td>
+                <td>120</td>
+                <td>Unidades</td>
+                <td>OK</td>
+            </tr>
+
+            <tr>
+                <td>Queso Fresco</td>
+                <td>Lácteos</td>
+                <td>40</td>
+                <td>Kg</td>
+                <td style="color:orange;">Bajo stock</td>
+            </tr>
+
+        </table>
+    </div>
+</div>
+
+</body>
+</html>

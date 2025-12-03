@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inventario Disponible - Milkísimo</title>
+<link rel="stylesheet" href="vendors/typicons.font/font/typicons.css">
+  <link rel="stylesheet" href="vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="css/vertical-layout-light/style.css">
+  <link rel="shortcut icon" href="images/Icon.png" />
+
+
+<style>
+    body { margin:0; font-family:Arial; background:#eef6ff; }
+
+    .sidebar {
+        width:250px; height:100vh; position:fixed; top:0; left:0;
+        background: linear-gradient(135deg, #003366, #66CCFF);
+        padding:20px; color:white;
+    }
+    .sidebar h2 { text-align:center; }
+    .sidebar ul { list-style:none; padding:0; }
+    .sidebar li { margin:15px 0; font-size:18px; }
+
+    .content { margin-left:270px; padding:30px; }
+
+    h1 { color:#003366; }
+
+    table {
+        width:100%;
+        border-collapse: collapse;
+        background:white;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 3px 10px #0003;
+    }
+    th, td {
+        padding:15px;
+        text-align:left;
+        border-bottom:1px solid #eee;
+    }
+    th {
+        background:#003366;
+        color:white;
+    }
+    tr:hover { background:#f0f8ff; }
+</style>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+
+.sidebar {
+    width:250px; height:100vh; position:fixed; top:0; left:0;
+    background:linear-gradient(135deg,#003366,#66CCFF);
+    padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar li { margin:15px 0; font-size:18px; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 3px 10px #0003; margin-bottom:20px;
+}
+.alert {
+    padding:15px; margin-bottom:15px; border-radius:10px;
+    font-weight:bold;
+}
+.low { background:#ffe4e4; color:#a30000; }
+.exp { background:#fff3cd; color:#8a6d00; }
+
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+     <div class="container-fluid page-body-wrapper">
+        <nav class="sidebar sidebar-offcanvas" id="sidebar">
+            <ul class="nav" >
+                <li class="nav-item">
+                    <a class="nav-link" href="/J.Almacén.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">Inicio</span>
+                    </a>
+                </li>
+                <li>
+                    class="nav-item">
+                    <a class="nav-link" href="Paginas/inv_mov.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">📥 Entradas de Productos</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="/Paginas/inv_mov.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title📤 Salidas de Productos</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="nav-link" href="Paginas/inventario_disponible.html">
+                    <i class="typcn typcn-device-desktop menu-icon"></i>
+                    <span class="menu-title">🚨 Alertas de Inventario</span>
+                    </a>
+                </li>
+              </ul>
+        </nav>
+    </div>
+</div>
+
+<div class="content">
+    <h1>Inventario Disponible</h1>
+
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Presentación</th>
+            <th>Stock</th>
+        </tr>
+        <tr>
+            <td>Yogurt Fresa</td>
+            <td>1L</td>
+            <td>42</td>
+        </tr>
+        <tr>
+            <td>Leche Entera</td>
+            <td>1L</td>
+            <td>87</td>
+        </tr>
+        <tr>
+            <td>Queso Fresco</td>
+            <td>500g</td>
+            <td>19</td>
+        </tr>
+        <tr>
+            <td>Mantequilla</td>
+            <td>250g</td>
+            <td>34</td>
+        </tr>
+    </table>
+
+</div>
+
+
+<div class="sidebar">
+    <h2>Milkísimo</h2>
+    <ul>
+        <li>📥 Entradas de Productos</li>
+        <li>📤 Salidas de Productos</li>
+        <li>🚨 Alertas de Inventario</li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Alertas de Inventario</h1>
+
+    <div class="card">
+        <h2>Productos en Riesgo</h2>
+
+        <div class="alert low">
+            ⚠️ Queso Fresco – Stock bajo (7 unidades)
+        </div>
+
+        <div class="alert exp">
+            ⏳ Yogurt Natural – Próximo a vencer (2 días)
+        </div>
+
+        <div class="alert low">
+            ⚠️ Leche Entera – Stock crítico (5 unidades)
+        </div>
+
+    </div>
+</div>
+
+
+
+</body>
+</html>

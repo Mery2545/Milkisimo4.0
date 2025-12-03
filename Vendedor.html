@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Milkisimo - Vendedor</title>
+
+  <link rel="stylesheet" href="vendors/typicons.font/font/typicons.css">
+  <link rel="stylesheet" href="vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="css/vertical-layout-light/style.css">
+  <link rel="shortcut icon" href="images/Icon.png" />
+</head>
+
+<body>
+  <div class="container-scroller">
+
+    <!-- NAVBAR -->
+    <nav class="navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
+      <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+        <a class="navbar-brand brand-logo" href="vendedor.html"><img src="images/Logo.png" alt="logo" /></a>
+        <a class="navbar-brand brand-logo-mini" href="vendedor.html"><img src="images/logo-mini.png" alt="logo" /></a>
+      </div>
+
+      <div class="navbar-menu-wrapper d-flex align-items-center justify-content-end">
+
+        <ul class="navbar-nav mr-lg-2">
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link">Ventas</a></li>
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link">Inventario</a></li>
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link">Historial</a></li>
+        </ul>
+
+        <ul class="navbar-nav navbar-nav-right">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" id="profileDropdown" data-toggle="dropdown">
+              <i class="typcn typcn-user-outline"></i>
+              <span class="nav-profile-name">Vendedor</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right navbar-dropdown">
+              <a class="dropdown-item"><i class="typcn typcn-cog"></i> Configuración</a>
+              <a class="dropdown-item" href="login.html"><i class="typcn typcn-power"></i> Cerrar sesión</a>
+            </div>
+          </li>
+
+          <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center"
+            type="button" data-toggle="offcanvas">
+            <span class="typcn typcn-th-menu"></span>
+          </button>
+        </ul>
+
+      </div>
+    </nav>
+    <div class="container-fluid page-body-wrapper">
+
+      <!-- SIDEBAR -->
+      <nav class="sidebar sidebar-offcanvas" id="sidebar">
+        <ul class="nav">
+
+          <li class="nav-item">
+            <div class="d-flex sidebar-profile">
+              <div class="sidebar-profile-image">
+                <img src="/images/faces/face15.jpg" alt="image">
+              </div>
+              <div class="sidebar-profile-name">
+                <p class="sidebar-name">Vendedor</p>
+                <p class="sidebar-designation">Área Comercial</p>
+              </div>
+            </div>
+            <p class="sidebar-menu-title">Panel del Vendedor</p>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Vendedor.html">
+              <i class="typcn typcn-shopping-cart menu-icon"></i>
+              <span class="menu-title">Inicio</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/ventas_producto.html">
+              <i class="typcn typcn-shopping-cart menu-icon"></i>
+              <span class="menu-title">Registrar Venta</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/inventario_disponible.html">
+              <i class="typcn typcn-box menu-icon"></i>
+              <span class="menu-title">Inventario Disponible</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Paginas/ventas_vendedor.html">
+              <i class="typcn typcn-chart-line menu-icon"></i>
+              <span class="menu-title">Historial de Ventas</span>
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+      <!-- MAIN PANEL -->
+      <div class="main-panel">
+        <div class="content-wrapper">
+
+          <h3 class="mb-4 font-weight-bold">Registrar Venta</h3>
+
+          <div class="row">
+
+            <!-- TARJETA: Ventas de hoy -->
+            <div class="col-xl-4 col-md-6 grid-margin stretch-card">
+              <div class="card card-statistics">
+                <div class="card-body">
+                  <div class="clearfix">
+                    <div class="float-left">
+                      <i class="typcn typcn-chart-line icon-lg text-primary"></i>
+                    </div>
+                    <div class="float-right">
+                      <p class="mb-0 text-right">Ventas Hoy</p>
+                      <div class="fluid-container">
+                        <h3 class="font-weight-medium text-right mb-0">36</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="mt-3">Ventas registradas por ti hoy.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TARJETA: Total vendido -->
+            <div class="col-xl-4 col-md-6 grid-margin stretch-card">
+              <div class="card card-statistics">
+                <div class="card-body">
+                  <div class="clearfix">
+                    <div class="float-left">
+                      <i class="typcn typcn-credit-card icon-lg text-success"></i>
+                    </div>
+                    <div class="float-right">
+                      <p class="mb-0 text-right">Total Vendido</p>
+                      <div class="fluid-container">
+                        <h3 class="font-weight-medium text-right mb-0">S/ 1,245</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="mt-3">Monto total de tus ventas hoy.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TARJETA: Productos -->
+            <div class="col-xl-4 col-md-12 grid-margin stretch-card">
+              <div class="card card-statistics">
+                <div class="card-body">
+                  <div class="clearfix">
+                    <div class="float-left">
+                      <i class="typcn typcn-th-outline icon-lg text-info"></i>
+                    </div>
+                    <div class="float-right">
+                      <p class="mb-0 text-right">Productos</p>
+                      <div class="fluid-container">
+                        <h3 class="font-weight-medium text-right mb-0">14</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="mt-3">Productos disponibles para venta.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- GRÁFICA -->
+          <div class="row">
+            <div class="col-xl-12">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Ventas por producto (hoy)</h4>
+                  <canvas id="chartVentas"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <footer class="footer">
+          <div class="d-sm-flex justify-content-center justify-content-sm-between">
+            <span class="text-center">© Milkísimo 2025</span>
+          </div>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="vendors/js/vendor.bundle.base.js"></script>
+  <script src="js/off-canvas.js"></script>
+  <script src="js/hoverable-collapse.js"></script>
+  <script src="js/template.js"></script>
+  <script src="vendors/chart.js/Chart.min.js"></script>
+
+  <script>
+    new Chart(document.getElementById("chartVentas"), {
+      type: 'bar',
+      data: {
+        labels: ["Yogur", "Leche", "Queso", "Mantequilla"],
+        datasets: [{
+          label: "Ventas unidades",
+          data: [12, 8, 10, 6],
+          backgroundColor: [
+            "rgba(0,120,255,0.7)",
+            "rgba(255,200,0,0.7)",
+            "rgba(0,180,120,0.7)",
+            "rgba(255,80,80,0.7)"
+          ]
+        }]
+      }
+    });
+  </script>
+
+</body>
+</html>

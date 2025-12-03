@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Milkisimo - Administrador</title>
+
+  <link rel="stylesheet" href="vendors/typicons.font/font/typicons.css">
+  <link rel="stylesheet" href="vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="css/vertical-layout-light/style.css">
+  <link rel="shortcut icon" href="images/Icon.png" />
+</head>
+
+<body>
+  <div class="container-scroller">
+
+    <!-- NAVBAR -->
+    <nav class="navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
+      <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+        <a class="navbar-brand brand-logo" href="Administración.html"><img src="images/Logo.png" alt="logo" /></a>
+        <a class="navbar-brand brand-logo-mini" href="Administración.html"><img src="images/logo-mini.png" alt="logo" /></a>
+      </div>
+
+      <div class="navbar-menu-wrapper d-flex align-items-center justify-content-end">
+       <!-- <ul class="navbar-nav mr-lg-2">
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link" href="#">Dashboard</a></li>
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link" href="#">Reportes</a></li>
+          <li class="nav-item d-none d-lg-flex"><a class="nav-link" href="#">Inventario</a></li>
+        </ul>-->
+
+        <ul class="navbar-nav navbar-nav-right">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" data-toggle="dropdown">
+              <i class="typcn typcn-user-outline"></i>
+              <span class="nav-profile-name">Administrador General</span>
+            </a>
+
+            <div class="dropdown-menu dropdown-menu-right navbar-dropdown">
+              <a class="dropdown-item"><i class="typcn typcn-cog"></i> Configuración</a>
+              <a class="dropdown-item" href="login.html"><i class="typcn typcn-power"></i> Cerrar sesión</a>
+            </div>
+          </li>
+
+          <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center" type="button" data-toggle="offcanvas">
+            <span class="typcn typcn-th-menu"></span>
+          </button>
+        </ul>
+      </div>
+    </nav>
+    <div class="container-fluid page-body-wrapper">
+
+      <!-- SIDEBAR -->
+      <nav class="sidebar sidebar-offcanvas" id="sidebar">
+        <ul class="nav">
+
+          <li class="nav-item">
+            <div class="d-flex sidebar-profile">
+              <div class="sidebar-profile-image">
+                <img src="images/faces/face29.png" alt="image">
+              </div>
+              <div class="sidebar-profile-name">
+                <p class="sidebar-name">Administrador General</p>
+                <p class="sidebar-designation">Control total</p>
+              </div>
+            </div>
+            <p class="sidebar-menu-title">Menú Principal</p>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Administración.html">
+              <i class="typcn typcn-device-desktop menu-icon"></i>
+              <span class="menu-title">Inicio</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#usuarios" aria-expanded="false">
+              <i class="typcn typcn-user-add-outline menu-icon"></i>
+              <span class="menu-title">Gestión de Usuarios</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="usuarios">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="Paginas/crear_usuario.html">Crear Usuario</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/Registrar_usuarios.html">Registrar usuarios</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/roles.html">Roles</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/Contraseñas.html">Contraseñas</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/lista_usuarios.html">Lista de Usuarios</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#inventario">
+              <i class="typcn typcn-th-small-outline menu-icon"></i>
+              <span class="menu-title">Inventario</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="inventario">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="Paginas/inv_general.html">Inventario General</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/inv_mov.html">Entradas y salidas</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/inv_vencer.html">Próximos a vencer</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/inv_agotarse.html">Productos por agotarse</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/inv_stock.html">Stock actual</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#produccion">
+              <i class="typcn typcn-briefcase menu-icon"></i>
+              <span class="menu-title">Producción</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="produccion">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="Paginas/prod_activa.html">Producción activa</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/lotes_recientes.html">Lotes en proceso</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/prod_insumos.html">Insumos usados</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/prod_calidad.html">Control de Calidad</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#Registro_lotes">
+              <i class="typcn typcn-briefcase menu-icon"></i>
+              <span class="menu-title">REGISTRO DE LOTES</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="Registro_lotes">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="Paginas/prod_lotes.html">Crear lote</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/prod_activa.html">Ver lotes recientes</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#reportes">
+              <i class="typcn typcn-chart-pie-outline menu-icon"></i>
+              <span class="menu-title">Reportes</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="reportes">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="Paginas/rep_ventas.html">Reporte de Ventas</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/rep_inventario.html">Reporte de Inventario</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/rep_produccion.html">Reporte de Producción</a></li>
+              </ul>
+            </div>
+          </li>
+
+           <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#Mantenimiento">
+              <i class="typcn typcn-chart-pie-outline menu-icon"></i>
+              <span class="menu-title">Mantenimiento</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="Mantenimiento">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="Paginas/configuración.html">Configuración</a></li>
+                <li class="nav-item"><a class="nav-link" href="Paginas/rep_estado_sistema.html">Estado del sistema</a></li>
+              </ul>
+            </div>
+          </li>
+
+        </ul>
+      </nav>
+      <!-- MAIN PANEL -->
+      <div class="main-panel">
+        <div class="content-wrapper">
+
+          <h3 class="mb-4 font-weight-bold">Bienvenido, Administrador General</h3>
+
+          <div class="row">
+            <div class="col-xl-4 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Ventas del día</h4>
+                  <canvas id="chartVentas"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Inventario actual</h4>
+                  <canvas id="chartInventario"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Producción activa</h4>
+                  <canvas id="chartProduccion"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <footer class="footer">
+          <div class="d-sm-flex justify-content-center justify-content-sm-between">
+            <span class="text-center">Copyright 
+              © Milkísimo 2025</span>
+          </div>
+        </footer>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="vendors/js/vendor.bundle.base.js"></script>
+  <script src="js/off-canvas.js"></script>
+  <script src="js/hoverable-collapse.js"></script>
+  <script src="js/template.js"></script>
+
+  <!-- CHARTS -->
+  <script src="vendors/chart.js/Chart.min.js"></script>
+
+  <script>
+    /* Gráfica ejemplo */
+    new Chart(document.getElementById("chartVentas"), {
+      type: 'bar',
+      data: {
+        labels: ["Lunes", "Martes", "Miércoles"],
+        datasets: [{
+          label: "Ventas",
+          data: [20, 35, 40],
+          backgroundColor: "rgba(0,91,187,0.7)"
+        }]
+      }
+    });
+
+    new Chart(document.getElementById("chartInventario"), {
+  type: 'bar',
+  data: {
+    labels: ["Leche", "Yogurt", "Queso"],
+    datasets: [{
+      label: "Unidades en Stock",
+      data: [120, 75, 50],
+      backgroundColor: "rgba(0,91,187,0.7)"
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { display: true }
+    }
+  }
+});
+
+new Chart(document.getElementById("chartProduccion"), {
+  type: 'line',
+  data: {
+    labels: ["7 AM", "9 AM", "11 AM", "1 PM", "3 PM"],
+    datasets: [{
+      label: "Lotes en Proceso",
+      data: [3, 5, 4, 6, 7],
+      borderColor: "#005BBB",
+      backgroundColor: "rgba(0,91,187,0.25)",
+      borderWidth: 3,
+      tension: 0.4
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { display: true }
+    },
+    scales: {
+      y: { beginAtZero: true }
+    }
+  }
+});
+
+  </script>
+
+</body>
+</html>

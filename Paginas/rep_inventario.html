@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Inventario - Milkísimo</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#eef6ff; }
+.sidebar {
+  width:250px; height:100vh;
+  background:linear-gradient(135deg,#003366,#66CCFF);
+  position:fixed; top:0; left:0; padding:20px; color:white;
+}
+.sidebar h2 { text-align:center; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { margin:15px 0; cursor:pointer; }
+
+.content { margin-left:270px; padding:30px; }
+h1 { color:#003366; }
+
+.card {
+  background:white; padding:25px; border-radius:12px;
+  box-shadow:0 3px 10px #0003; margin-bottom:20px;
+}
+
+.status-low { color:red; font-weight:bold; }
+.status-ok { color:green; font-weight:bold; }
+.status-warn { color:orange; font-weight:bold; }
+
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+th { background:#003366; color:white; padding:12px; }
+td { padding:12px; border-bottom:1px solid #cdd8e4; }
+
+.chart {
+  height:180px; background:linear-gradient(90deg,#003366,#66CCFF);
+  border-radius:10px; margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Milkísimo</h2>
+  <ul>
+    <li>📊 Reporte de Ventas</li>
+    <li>📦 Reporte de Inventario</li>
+    <li>⚙ Reporte de Producción</li>
+  </ul>
+</div>
+
+<div class="content">
+  <h1>Reporte de Inventario</h1>
+
+  <div class="card">
+    <h2 style="color:#003366;">Resumen de Stock</h2>
+
+    <div class="chart"></div>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#003366;">Inventario General</h2>
+
+    <table>
+      <tr>
+        <th>Producto</th>
+        <th>Stock</th>
+        <th>Estado</th>
+      </tr>
+
+      <tr>
+        <td>Yogurt Fresa</td>
+        <td>320 und</td>
+        <td class="status-ok">Normal</td>
+      </tr>
+
+      <tr>
+        <td>Queso Fresco</td>
+        <td>60 Kg</td>
+        <td class="status-warn">Bajo</td>
+      </tr>
+
+      <tr>
+        <td>Leche Pasteurizada</td>
+        <td>15 cajas</td>
+        <td class="status-low">Crítico</td>
+      </tr>
+
+    </table>
+  </div>
+
+</div>
+
+</body>
+</html>
